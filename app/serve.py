@@ -1,7 +1,7 @@
 '''
-Glowstone
-Main Ownership: Zhong Rui Li
-Description: handles flask and jinja coordination
+nUMMbuRRRR
+Main Ownership: 67diddyblud
+Description: handles flask and jinja coordination, along with
 Time spent: 5h
 '''
 
