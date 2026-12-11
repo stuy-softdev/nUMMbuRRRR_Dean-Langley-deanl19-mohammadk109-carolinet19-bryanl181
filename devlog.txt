@@ -6,7 +6,8 @@ Added all initial files necessary for the project.
 ##### `deanL -- 2026-12-10 8:37`
 Working on design doc.
 
-##### `firstL -- TIMESTAMP`
+##### `mohammadK -- 2026-12-11 13:08`
+Finished assigned sections on design doc.
 
 ##### `firstL -- TIMESTAMP`
 
