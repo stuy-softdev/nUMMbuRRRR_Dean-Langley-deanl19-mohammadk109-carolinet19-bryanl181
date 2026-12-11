@@ -6,9 +6,20 @@ import pycurl
 from io import BytesIO
 import requests
 
-URL = "https://lrclib.net/api/search?q=yorushika"
 
-req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
-with urllib.request.urlopen(req) as response:
-    everything = json.loads(response.read().decode("utf-8"))
-print(everything[0])
+
+
+
+def search_lrclib(query):
+    return f"https://lrclib.net/api/search?q={ query }"
+
+def getLyrics(song_name, artist_name):
+    URL = search_lrclib(song_name)
+    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req) as response:
+        search = json.loads(response.read().decode("utf-8"))
+        for song in search:
+            print(song['name'])
+            print(song['artistName'])
+
+getLyrics("Buffer", "Empty old City")
