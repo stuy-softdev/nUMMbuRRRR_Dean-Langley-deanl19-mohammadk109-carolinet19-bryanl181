@@ -3,7 +3,8 @@
 ##### `mohammadK -- 2026-11-4 09:17`
 Added all initial files necessary for the project.
 
-##### `firstL -- TIMESTAMP`
+##### `deanL -- 2026-12-10 8:37`
+Working on design doc.
 
 ##### `firstL -- TIMESTAMP`
 
