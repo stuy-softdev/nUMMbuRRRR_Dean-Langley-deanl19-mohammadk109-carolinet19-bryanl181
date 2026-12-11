@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book & Quill</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+
+<body>
+    {% include "navbar.html" %}
+
+    <h1 class="home-title">book &amp; quill</h1>
+    
+    <div class="account-link index-actions">
+        <a href="{{url_for('login')}}">
+            <button type="button">Log In</button>
+        </a>
+        <a href="{{url_for('register')}}">
+            <button type="button">Register</button>
+        </a>
+    </div>
+
+    {% include "footer.html" %}
+</body>
+</html>
